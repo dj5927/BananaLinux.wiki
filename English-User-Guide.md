@@ -80,6 +80,14 @@ If a system is missing, check that it is not set to `Hidden` under **Shown syste
 
 Check the destination drive and folder before downloading. Use **Download history** to review completed jobs and their files. Clearing history removes completed records, not the downloaded files. To read a long filename, leave the selection on it briefly and the name will scroll.
 
+### How to find your TeraBox NDUS token
+
+1. In Chrome on your PC, sign in to [TeraBox](https://www.terabox.com/) with **your own account**.
+2. Open **F12 → Application → Storage → Cookies**, then select the TeraBox site. Find the cookie named `ndus` and copy only its **Value**. [Chrome's guide to viewing cookies](https://developer.chrome.com/docs/devtools/application/cookies#open)
+3. Save just that value on one UTF-8 line in `/data/banana/filehub-keys/terabox.txt` on BananaOS. Create the folder if it is missing. Then open **Files → X (FileHub) → Add TeraBox → START (Save)**. You can also enter the value directly on the device.
+
+> NDUS is a sign-in token. Treat it like a password. Do not share the plain-text key file or screenshots that show the token.
+
 ## 06 Nintendo 3DS
 
 > **Per-game installation of updates and DLC was added in the [v93 test release](https://github.com/dj5927/BananaLinux/releases/tag/v0.5.3.6.93).** This menu does not appear in stable v83 or in v92.

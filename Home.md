@@ -82,6 +82,14 @@ v83부터 3DS·PSP·드림캐스트의 실행에 필요한 런타임이 이미�
 
 다운로드 전에 대상 저장소와 폴더를 확인하세요. **다운로드 이력**에서 완료 작업과 파일을 확인할 수 있습니다. **내역삭제**는 완료 기록만 지우고 받은 파일은 지우지 않습니다. 긴 파일명은 커서를 잠시 두면 스크롤로 확인할 수 있습니다.
 
+### TeraBox NDUS 확인 방법
+
+1. PC Chrome에서 [TeraBox](https://www.terabox.com/)에 **본인 계정**으로 로그인합니다.
+2. **F12 → Application(애플리케이션) → Storage(저장용량) → Cookies → TeraBox 사이트**로 이동합니다. 이름이 `ndus`인 쿠키의 **Value(값)**만 복사합니다. [Chrome 쿠키 확인 방법](https://developer.chrome.com/docs/devtools/application/cookies#open)
+3. 바나나OS의 `/data/banana/filehub-keys/terabox.txt`에 복사한 값만 UTF-8 한 줄로 저장합니다. 폴더가 없으면 직접 만드세요. **파일 → X(허브) → TeraBox 추가 → START(저장)**로 연결합니다. 파일 대신 기기에서 값을 직접 입력해도 됩니다.
+
+> NDUS는 로그인 토큰입니다. 비밀번호처럼 다루고, 평문 키 파일이나 토큰이 보이는 스크린샷을 공유하지 마세요.
+
 ## 06 닌텐도 3DS
 
 > **업데이트·DLC 개별 설치는 [v93 시험판](https://github.com/dj5927/BananaLinux/releases/tag/v0.5.3.6.93)에서 추가되었습니다.** 정식 v83이나 v92에서는 이 메뉴가 보이지 않습니다.
