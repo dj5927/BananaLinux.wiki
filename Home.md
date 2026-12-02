@@ -1,5 +1,7 @@
 # 🍌 BananaOS 한국어판 사용 가이드
 
+[English User Guide](https://github.com/dj5927/BananaLinux/wiki/English-User-Guide)
+
 **Anbernic RG DS · RG DS Plus**용 BananaOS 한글화 및 개선판입니다. 처음 설치하는 분부터 게임별 옵션이나 파일허브를 찾는 분까지, 기기에서 바로 따라 할 수 있는 순서로 정리했습니다.
 
 [정식판 다운로드](https://github.com/dj5927/BananaLinux/releases/latest) · [전체 변경 이력](https://github.com/dj5927/BananaLinux/releases) · [v93 시험판](https://github.com/dj5927/BananaLinux/releases/tag/v0.5.3.6.93)
