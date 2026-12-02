@@ -35,6 +35,8 @@ v83부터 3DS·PSP·드림캐스트의 실행에 필요한 런타임이 이미�
 
 아래는 주요 지원 플랫폼입니다. 경로는 **게임 데이터를 넣는 저장소**의 루트 기준입니다. 확장자는 대표 예시이고, 게임·코어별 호환성은 다를 수 있습니다.
 
+**시험판**으로 표시한 기종은 [v0.5.3.6.84 시험판](https://github.com/dj5927/BananaLinux/releases/tag/v0.5.3.6.84)에서 추가됐으며, 정식판 v0.5.3.6.83에는 없고 [v0.5.3.6.93 시험판](https://github.com/dj5927/BananaLinux/releases/tag/v0.5.3.6.93)에는 포함돼 있습니다.
+
 | 플랫폼 | 저장소 경로 | 참고 |
 | --- | --- | --- |
 | Nintendo DS | `roms/nds` | BananaDS·SuperDrastic·DSCore. 게임에 맞춰 선택 |
@@ -43,9 +45,9 @@ v83부터 3DS·PSP·드림캐스트의 실행에 필요한 런타임이 이미�
 | NES·SNES·Mega Drive·N64 | `roms/nes` · `roms/snes` · `roms/megadrive` · `roms/n64` | 시스템별 설정에서 실행기와 화면 옵션 확인 |
 | PlayStation·PSP·Dreamcast | `roms/psx` · `roms/psp` · `roms/dreamcast` | DuckStation·PPSSPP·Flycast 계열 |
 | FinalBurn Neo·Game & Watch | `roms/fbneo` · `roms/gameandwatch` | 코어에 맞는 롬셋 필요. Game & Watch 아트는 `artwork` 하위 폴더 |
-| PC Engine·PC Engine CD | `roms/pcengine` · `roms/pcenginecd` | CD 이미지는 CD 전용 폴더에 |
-| WonderSwan·Neo Geo Pocket | `roms/wonderswan` · `roms/wonderswancolor` · `roms/ngp` · `roms/ngpc` | 컬러 기종은 폴더가 따로 있음 |
-| MSX·MS-DOS·ScummVM | `roms/msx` · `roms/dos` · `roms/scummvm` | DOS와 ScummVM은 하단 터치 마우스·키보드 지원 |
+| PC Engine·PC Engine CD (**시험판**) | `roms/pcengine` · `roms/pcenginecd` | CD 이미지는 CD 전용 폴더에 넣으세요. 사용자가 준비한 시스템 카드 BIOS가 필요합니다(기본 미포함). |
+| WonderSwan·Neo Geo Pocket (**시험판**) | `roms/wonderswan` · `roms/wonderswancolor` · `roms/ngp` · `roms/ngpc` | 컬러 기종은 폴더가 따로 있음 |
+| MSX·MS-DOS·ScummVM (**시험판**) | `roms/msx` · `roms/dos` · `roms/scummvm` | DOS와 ScummVM은 하단 터치 마우스·키보드 지원 |
 | Commodore 64·ZX Spectrum·PICO-8 | `roms/c64` · `roms/zxspectrum` · `roms/pico-8` | 파일 형식은 플랫폼별로 다름 |
 | EasyRPG·MKXP·포트 | `roms/easyrpg` · `roms/mkxp` · `roms/ports` | 작동 방식과 필요한 파일은 게임·엔진별로 다름 |
 

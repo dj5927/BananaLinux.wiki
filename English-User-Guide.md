@@ -33,6 +33,8 @@ Since v83, the image includes the runtimes needed for 3DS, PSP, and Dreamcast. Y
 
 The paths below start at the root of the **storage that holds your games**. These are the main supported systems. Supported file formats and compatibility vary by game and core.
 
+Systems marked **Test builds** were introduced in [v0.5.3.6.84 test](https://github.com/dj5927/BananaLinux/releases/tag/v0.5.3.6.84). They are not in stable v0.5.3.6.83 and are included in [v0.5.3.6.93 test](https://github.com/dj5927/BananaLinux/releases/tag/v0.5.3.6.93).
+
 | Platform | Folder | Notes |
 | --- | --- | --- |
 | Nintendo DS | `roms/nds` | BananaDS, SuperDrastic, or DSCore. Choose what works best for each game. |
@@ -41,9 +43,9 @@ The paths below start at the root of the **storage that holds your games**. Thes
 | NES, SNES, Mega Drive, N64 | `roms/nes` · `roms/snes` · `roms/megadrive` · `roms/n64` | Check each system's emulator and display settings. |
 | PlayStation, PSP, Dreamcast | `roms/psx` · `roms/psp` · `roms/dreamcast` | DuckStation, PPSSPP, and Flycast-based options. |
 | FinalBurn Neo, Game & Watch | `roms/fbneo` · `roms/gameandwatch` | Use the ROM set that matches the core. Game & Watch artwork goes in the `artwork` subfolder. |
-| PC Engine, PC Engine CD | `roms/pcengine` · `roms/pcenginecd` | Put CD images in the CD folder. |
-| WonderSwan, Neo Geo Pocket | `roms/wonderswan` · `roms/wonderswancolor` · `roms/ngp` · `roms/ngpc` | Color systems have their own folders. |
-| MSX, MS-DOS, ScummVM | `roms/msx` · `roms/dos` · `roms/scummvm` | DOS and ScummVM support a touch mouse and keyboard on the lower screen. |
+| PC Engine, PC Engine CD (**Test builds**) | `roms/pcengine` · `roms/pcenginecd` | Put CD images in the CD folder. A user-supplied System Card BIOS is required and is not included. |
+| WonderSwan, Neo Geo Pocket (**Test builds**) | `roms/wonderswan` · `roms/wonderswancolor` · `roms/ngp` · `roms/ngpc` | Color systems have their own folders. |
+| MSX, MS-DOS, ScummVM (**Test builds**) | `roms/msx` · `roms/dos` · `roms/scummvm` | DOS and ScummVM support a touch mouse and keyboard on the lower screen. |
 | Commodore 64, ZX Spectrum, PICO-8 | `roms/c64` · `roms/zxspectrum` · `roms/pico-8` | File formats vary by platform. |
 | EasyRPG, MKXP, ports | `roms/easyrpg` · `roms/mkxp` · `roms/ports` | Setup and required files vary by game and engine. |
 
